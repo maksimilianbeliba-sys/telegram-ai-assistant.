@@ -1,3 +1,4 @@
+<img width="1797" height="702" alt="Снимок экрана 2026-12-06 181639" src="https://github.com/user-attachments/assets/e8e49c65-d022-41d3-bf82-2371f86b8f3e" />
 # Telegram AI Assistant
 
 An AI-powered Telegram chatbot built with **n8n** and **OpenAI GPT-4o-mini**.
